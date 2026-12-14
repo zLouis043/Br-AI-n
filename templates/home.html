@@ -1,0 +1,30 @@
+{% extends "base.html" %} {% block title %}Home{% endblock %} {% block content
+%}
+<h2>Benvenuto!</h2>
+<p>Cerca una località per vedere il meteo dei prossimi tre giorni.</p>
+
+<section class="meteo">
+  <form id="meteo-form">
+    <input type="text" id="citta" placeholder="Es. Bologna" required />
+    <button type="submit">Cerca</button>
+  </form>
+
+  <p id="meteo-stato"></p>
+  <h3 id="meteo-titolo"></h3>
+
+  <table id="meteo-tabella" hidden>
+    <thead>
+      <tr>
+        <th>Giorno</th>
+        <th>Data</th>
+        <th>Diurna (°C)</th>
+        <th>Notturna (°C)</th>
+      </tr>
+    </thead>
+    <tbody id="meteo-corpo"></tbody>
+  </table>
+</section>
+{# Lo script lo mettiamo alla fine, in modo tale che al suo avvio tutti gli id
+sono stati già ben definiti nella pagina #}
+<script src="{{ url_for('static', filename='meteo.js') }}"></script>
+{% endblock %}

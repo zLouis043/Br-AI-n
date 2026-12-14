@@ -1,0 +1,50 @@
+{#
+  Template base, lo usiamo in modo tale che tutte le altre view vengano estese da qui e che riempiano
+  solo il blocco content, in questo modo header, menu e footer restano sempre in ogni pagina e vengono
+  definiti solo una volta
+  #}
+
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {# Le pagine possono cambiare titolo ma noi ne definiamo uno standard che è il nome effettivo del progetto #}
+    <title>Br-AI-n | {% block title %}Test your AI skills{% endblock %}</title>
+    {# dichiariamo il file di css principale che deve essere preso dal percorso 'static' #}
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <header>
+      <h1>Br-AI-n</h1>
+      <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+        {# il menu cambia se l'utente è loggato o meno, current_user è disponibile in tutti i template grazie a Flask-login.
+           Infatti logout ha senso solo se sei logged-in e il quiz può essere effettuato solo una volta entrati
+         #}
+        {% if current_user.is_authenticated %}
+        <a href="{{ url_for('quiz') }}">Quiz</a>
+          <a href="{{ url_for('logout') }}">Logout ({{ current_user.nickname }})</a>
+        {% else %}
+          <a href="{{ url_for('register') }}">Registrati</a>
+          <a href="{{ url_for('login') }}">Login</a>
+        {% endif %}
+      </nav>
+    </header>
+
+    <main>
+      {# Mostiramo i messaggi creati con flash() nelle varie routes. La categoria ("success", "erorr") diventa qui una classe CSS#}
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+          <div class="flash {{ category }}">{{ message }}</div>
+        {% endfor %}
+      {% endwith %}
+      {# Qui ogni pagine inserisce il suo contenuto#}
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+      <p>Creato da Luigi Inquieto - <a href="mailto:inquietoluigi@gmail.com">inquietoluigi@gmail.com</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Registrazione{% endblock %}
+
+{% block content %}
+  <section class="form_accesso">
+  <h2>Registrati</h2>
+  <h3 class="catch_phrase">Metti alla prova le tue conoscenze!</h3>
+
+  {#
+    Qui inviamo il form in POST, i dati vanno alla stessa url, dunque "/register"
+    però con il metodo POST. Quindi i vari attributi in input vengono ricevuti da app.py e validati
+    #}
+  <form method="post" class="auth-form">
+    <label for="nickname">Nickname (3-30 caratteri)</label>
+    <input type="text" id="nickname" name="nickname" required minlength="3" maxlength="30" 
+           value="{{ nickname or '' }}">
+
+    <label for="password">Password (min. 6 caratteri)</label>
+    <input type="password" id="password" name="password" required minlength="6">
+
+    <label for="confirm">Conferma password</label>
+    <input type="password" id="confirm" name="confirm" required minlength="6">
+
+    <button type="submit">Registrati</button>
+  </form>
+
+  <p>Hai già un account? <a href="{{ url_for('login') }}">Accedi</a></p>
+  </section>
+{% endblock %}

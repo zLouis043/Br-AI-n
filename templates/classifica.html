@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}Classifica{% endblock %}
+
+{% block content %}
+  <section class="classifica">
+    <h2>Classifica globale</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Giocatore</th><th>Punti</th></tr>
+      </thead>
+      <tbody>
+        {#
+            La lista è già ordinata. Se l'utente che ora si sta disegnando nella tabella è lo stesso che attualmente è loggato
+            gli si aggiunge la classe css "io" in maniera tale da evidenziarlo
+            #}
+        {% for u in classifica %}
+          <tr {% if u.id == current_user.id %}class="io"{% endif %}>
+            <td>{{ loop.index }}</td>
+            <td>{{ u.nickname }}</td>
+            <td>{{ u.score }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <section class="back_to">
+    <div class="link"><a href="{{ url_for('quiz') }}">Torna al quiz</a></div>
+  </section>
+  
+{% endblock %}

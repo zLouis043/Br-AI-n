@@ -1,0 +1,29 @@
+{% extends "base.html" %} {% block title %}Login{% endblock %} {% block content
+%}
+<section class="form_accesso">
+  <h2>Bentornato!</h2>
+  <h3 class="catch_phrase">Effettua il login per giocare ai nostri quiz!</h3>
+
+  {# qui definiamo una struttura molto simile alla registrazione solo con
+  nickname e password #}
+  <form method="post" class="auth-form">
+    <label for="nickname">Nickname</label>
+    <input
+      type="text"
+      id="nickname"
+      name="nickname"
+      required
+      minlength="3" 
+      maxlength="30"
+      value="{{ nickname or '' }}"
+    />
+
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" required minlength="6" />
+
+    <button type="submit">Accedi</button>
+  </form>
+
+  <p>Non hai un account? <a href="{{ url_for('register') }}">Registrati</a></p>
+</section>
+{% endblock %}

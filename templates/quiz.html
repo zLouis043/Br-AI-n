@@ -1,0 +1,33 @@
+{% extends "base.html" %} {% block title %}Quiz{% endblock %} {% block content
+%}
+<h2>Quante ne sai sullo sviluppo di intelligenza artificiale in Python?</h2>
+{# current_user.score è il punteggio dell'utente loggato, letto dal database #}
+<p class="punteggio">
+  Il tuo attuale punteggio generale: <strong>{{ current_user.score }}</strong>
+</p>
+
+<section class="blocco_domanda">
+  {# "domanda" e "risposte" arrivano da render_template in app.py #}
+  <p class="domanda">{{ domanda }}</p>
+  <form method="post">
+    {# Qui definiamo un bottone per ogni risposta. Tutti hanno name="risposta",
+    il valore effettivo è la sua posizione, e infatti è ciò che arriva al server
+    all'invio. Non viene inviata la risposta corretta perché il browser, non la
+    conosce #} {% for r in risposte %}
+    <button
+      type="submit"
+      name="risposta"
+      value="{{ loop.index0 }}"
+      class="risposta"
+    >
+      {{ r }}
+    </button>
+    {% endfor %}
+  </form>
+  <section class="back_to">
+    <div class="link">
+      <a href="{{ url_for('classifica') }}">Vedi classifica completa</a>
+    </div>
+  </section>
+</section>
+{% endblock %}

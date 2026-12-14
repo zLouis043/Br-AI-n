@@ -1,0 +1,202 @@
+[
+  {
+    "domanda": "Qual è il file tipico in cui si scrive codice Python?",
+    "risposte": [
+      "Un file con estensione .py",
+      "Un file con estensione .html",
+      "Un file con estensione .xlsx",
+      "Un file con estensione .mp3"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Come si scrive un commento su una sola riga in Python?",
+    "risposte": [
+      "Con // all'inizio della riga",
+      "Con # all'inizio della riga",
+      "Con /* e */",
+      "Con -- all'inizio della riga"
+    ],
+    "corretta": 1
+  },
+  {
+    "domanda": "Quale parola chiave si usa in Python per definire una funzione?",
+    "risposte": [
+      "func",
+      "function",
+      "def",
+      "define"
+    ],
+    "corretta": 2
+  },
+  {
+    "domanda": "Cosa stampa a schermo il comando print(\"Ciao\")?",
+    "risposte": [
+      "Ciao",
+      "print",
+      "Ciao\"",
+      "Niente"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Quale tipo di dato rappresenta un numero intero in Python?",
+    "risposte": [
+      "str",
+      "int",
+      "bool",
+      "list"
+    ],
+    "corretta": 1
+  },
+  {
+    "domanda": "Qual è la libreria Python più famosa per lavorare con i dati in tabelle?",
+    "risposte": [
+      "pandas",
+      "PyGame",
+      "Django",
+      "Pillow"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Quale libreria Python si usa per creare grafici e disegnare dati?",
+    "risposte": [
+      "Matplotlib",
+      "Requests",
+      "Flask",
+      "SQLite"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Quale libreria Python è molto usata per il calcolo numerico e gli array?",
+    "risposte": [
+      "NumPy",
+      "Tkinter",
+      "BeautifulSoup",
+      "pytest"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Cos'è il machine learning?",
+    "risposte": [
+      "Un tipo di database",
+      "Una tecnica per far imparare ai computer dai dati",
+      "Un linguaggio di programmazione",
+      "Un formato di immagine"
+    ],
+    "corretta": 1
+  },
+  {
+    "domanda": "Cosa si intende per 'dati di training'?",
+    "risposte": [
+      "I dati usati per addestrare un modello",
+      "I dati che non sono mai stati salvati",
+      "I dati usati solo per il backup del computer",
+      "I dati che servono a spegnere il modello"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "In una rete neurale, a cosa servono i 'pesi'?",
+    "risposte": [
+      "A determinare quanto è importante ogni collegamento tra i neuroni",
+      "A misurare il peso del computer",
+      "A decidere il colore dell'interfaccia",
+      "A salvare le immagini"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Quale di queste è una libreria Python per il deep learning?",
+    "risposte": [
+      "PyTorch",
+      "Tkinter",
+      "SQLAlchemy",
+      "OpenCV"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Cosa significa 'addestrare' un modello di machine learning?",
+    "risposte": [
+      "Spegnere il modello",
+      "Fargli imparare a partire da esempi",
+      "Scrivere il codice al posto del computer",
+      "Cancellare i dati"
+    ],
+    "corretta": 1
+  },
+  {
+    "domanda": "In machine learning, cosa si chiama 'modello'?",
+    "risposte": [
+      "Una previsione o una funzione imparata dai dati",
+      "Un programma antivirus",
+      "Un tipo di cavo",
+      "Un foglio di calcolo vuoto"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Cosa può fare un modello di classificazione?",
+    "risposte": [
+      "Assegnare un'etichetta a un dato, per esempio riconoscere se una foto è di un gatto o di un cane",
+      "Aumentare la memoria RAM",
+      "Stampare fogli di carta",
+      "Creare un sito web"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Quale libreria è molto usata per costruire reti neurali in modo semplice?",
+    "risposte": [
+      "Keras",
+      "Requests",
+      "Flask",
+      "SQLite"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Cosa è un dataset?",
+    "risposte": [
+      "Un insieme di dati raccolti e organizzati",
+      "Un tipo di errore di Python",
+      "Un pulsante della tastiera",
+      "Un browser web"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Quale strumento è molto usato per scrivere codice Python per la data science passo dopo passo?",
+    "risposte": [
+      "Jupyter Notebook",
+      "Word",
+      "Photoshop",
+      "Calcolatrice"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Cosa succede se in Python scrivi un errore di sintassi?",
+    "risposte": [
+      "Il programma non parte e Python segnala l'errore",
+      "Il computer si spegne",
+      "Il codice viene eseguito comunque senza problemi",
+      "Python ignora sempre gli errori"
+    ],
+    "corretta": 0
+  },
+  {
+    "domanda": "Quale tra questi è un esempio di intelligenza artificiale che usi ogni giorno?",
+    "risposte": [
+      "Un assistente vocale che risponde alle domande",
+      "Un cavo USB",
+      "Un foglio di carta",
+      "Una tastiera meccanica"
+    ],
+    "corretta": 0
+  }
+]
